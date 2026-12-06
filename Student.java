@@ -15,7 +15,7 @@ public class Student {
     }
 
     public char grade() {
-        if (average() >= 90) {
+        if (average() >= 85) {
             return 'A';
         } else if (average() >= 80) {
             return 'B';
